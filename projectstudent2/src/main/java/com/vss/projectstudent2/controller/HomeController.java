@@ -36,6 +36,7 @@ public class HomeController {
     public String home(ModelMap modelMap){
 
         return CommonConst.ViewName.HOME;
+//        return "hello";
     }
     @GetMapping("/login")
     public String showLogin(ModelMap modelMap) throws NoSuchAlgorithmException {
